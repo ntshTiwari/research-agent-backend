@@ -197,12 +197,12 @@ Each phase lists: **Read** â†’ **Build** (core piece I write myself is marked â˜
 
 ## 10. Progress tracker
 
-Current phase: **Phase 0**
+Current phase: **Phase 1** (Phase 0 Prove still open)
 Start date: 2026-12-23
 
 | Phase | Read | Plan | Build | Ship | Prove | ADR |
 |---|---|---|---|---|---|---|
-| 0 Setup | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+| 0 Setup | [x] | [x] | [x] | [x] | [ ] | [x] |
 | 1 Backend core | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 2 Agent core | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 3 Async + reliability | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
@@ -213,7 +213,7 @@ Start date: 2026-12-23
 | 8 Job-ready package | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 
 Notes / blockers:
--
+- Phase 0: I wrote `/health` + test; the AI wrote `ci.yml` and ADR 0001 at my request. Prove still open: re-answer the CI questions (lockfile, job rename, post-merge run) and explain 4+ factors without AI.
 
 ## 11. Session-start prompt (copy this into any AI)
 
